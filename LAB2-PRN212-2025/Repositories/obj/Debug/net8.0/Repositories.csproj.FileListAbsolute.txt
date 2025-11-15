@@ -1,0 +1,17 @@
+D:\ProductManagementDemo111\Repositories\bin\Debug\net8.0\Repositories.deps.json
+D:\ProductManagementDemo111\Repositories\bin\Debug\net8.0\Repositories.dll
+D:\ProductManagementDemo111\Repositories\bin\Debug\net8.0\Repositories.pdb
+D:\ProductManagementDemo111\Repositories\bin\Debug\net8.0\BusinessObjects.dll
+D:\ProductManagementDemo111\Repositories\bin\Debug\net8.0\DataAccessLayer.dll
+D:\ProductManagementDemo111\Repositories\bin\Debug\net8.0\BusinessObjects.pdb
+D:\ProductManagementDemo111\Repositories\bin\Debug\net8.0\DataAccessLayer.pdb
+D:\ProductManagementDemo111\Repositories\obj\Debug\net8.0\Repositories.csproj.AssemblyReference.cache
+D:\ProductManagementDemo111\Repositories\obj\Debug\net8.0\Repositories.GeneratedMSBuildEditorConfig.editorconfig
+D:\ProductManagementDemo111\Repositories\obj\Debug\net8.0\Repositories.AssemblyInfoInputs.cache
+D:\ProductManagementDemo111\Repositories\obj\Debug\net8.0\Repositories.AssemblyInfo.cs
+D:\ProductManagementDemo111\Repositories\obj\Debug\net8.0\Repositories.csproj.CoreCompileInputs.cache
+D:\ProductManagementDemo111\Repositories\obj\Debug\net8.0\Reposito.787EC4B2.Up2Date
+D:\ProductManagementDemo111\Repositories\obj\Debug\net8.0\Repositories.dll
+D:\ProductManagementDemo111\Repositories\obj\Debug\net8.0\refint\Repositories.dll
+D:\ProductManagementDemo111\Repositories\obj\Debug\net8.0\Repositories.pdb
+D:\ProductManagementDemo111\Repositories\obj\Debug\net8.0\ref\Repositories.dll

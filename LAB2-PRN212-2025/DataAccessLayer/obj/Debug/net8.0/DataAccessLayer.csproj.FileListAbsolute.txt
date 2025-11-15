@@ -1,0 +1,15 @@
+D:\ProductManagementDemo111\DataAccessLayer\bin\Debug\net8.0\DataAccessLayer.deps.json
+D:\ProductManagementDemo111\DataAccessLayer\bin\Debug\net8.0\DataAccessLayer.dll
+D:\ProductManagementDemo111\DataAccessLayer\bin\Debug\net8.0\DataAccessLayer.pdb
+D:\ProductManagementDemo111\DataAccessLayer\bin\Debug\net8.0\BusinessObjects.dll
+D:\ProductManagementDemo111\DataAccessLayer\bin\Debug\net8.0\BusinessObjects.pdb
+D:\ProductManagementDemo111\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.csproj.AssemblyReference.cache
+D:\ProductManagementDemo111\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+D:\ProductManagementDemo111\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.AssemblyInfoInputs.cache
+D:\ProductManagementDemo111\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.AssemblyInfo.cs
+D:\ProductManagementDemo111\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.csproj.CoreCompileInputs.cache
+D:\ProductManagementDemo111\DataAccessLayer\obj\Debug\net8.0\DataAcce.E67BD773.Up2Date
+D:\ProductManagementDemo111\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.dll
+D:\ProductManagementDemo111\DataAccessLayer\obj\Debug\net8.0\refint\DataAccessLayer.dll
+D:\ProductManagementDemo111\DataAccessLayer\obj\Debug\net8.0\DataAccessLayer.pdb
+D:\ProductManagementDemo111\DataAccessLayer\obj\Debug\net8.0\ref\DataAccessLayer.dll
